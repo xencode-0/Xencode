@@ -25,7 +25,9 @@ Discord Bot Development
 
 Projects:
 
-Find them in the rest of the Github
+- [Kyiiv's Moderation Bot](https://github.com/xencode-0/Kyiiv-s-Moderation-Bot) - All-in-one Discord community management bot in Python
+- [Valiant Account Manager](https://github.com/xencode-0/ValiantAccountManagerTool) - Windows app in C# for running several Roblox accounts at once
+- [Discord Username Checker](https://github.com/xencode-0/discord-username-checker) - Python script that finds available Discord usernames and sends webhook alerts
 
 
 
